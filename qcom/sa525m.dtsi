@@ -14,10 +14,11 @@
 		hsuart2 = &qupv3_se8_2uart;
 	};
 
-    qcom_smem_bridge {
+    qcom_smem_bridge: qcom_smem_bridge {
         compatible = "qcom,smem-bridge";
         qcom,smem-item = <627>;
         qcom,smem-offset = <0>;
+        status = "okay";
 	};
 };
 
